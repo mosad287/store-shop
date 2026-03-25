@@ -1,0 +1,12 @@
+{
+  "app": {
+    "title": "My App"
+  },
+  "button": {
+    "add": "Add",
+    "cancel": "Cancel"
+  },
+  "messages": {
+    "welcome": "Welcome"
+  }
+}

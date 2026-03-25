@@ -1,0 +1,111 @@
+/* Variables */
+:root {
+  --bg-color: #fff;
+  --text-color: #000;
+  --primary-color: #007bff;
+  --secondary-color: #e0e0e0;
+}
+
+.dark {
+  --bg-color: #111;
+  --text-color: #fff;
+  --primary-color: #1e90ff;
+  --secondary-color: #222;
+}
+
+/* Body */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  font-family: sans-serif;
+}
+
+/* Navbar */
+.app-nav {
+  display: flex;
+  justify-content: center;
+  background-color: var(--secondary-color);
+  color: var(--text-color);
+  padding: 6px 12px;
+}
+
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  width: 100%;
+
+}
+
+/* Brand + logo */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hamburger {
+  display: none; /* يظهر على الموبايل فقط */
+  font-size: 24px;
+  background: none;
+  border: none;
+  color: var(--text-color);
+  cursor: pointer;
+}
+
+/* Links */
+.nav-links {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-color);
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Theme toggle button */
+.theme-toggle {
+  margin-left: 15px;
+  padding: 5px 10px;
+  cursor: pointer;
+  background: var(--secondary-color);
+  border: none;
+  color: var(--text-color);
+}
+
+
+
+/* Responsive - mobile */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+     position: absolute;
+       inset-inline-end: 128px;
+
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 5px;
+    background-color: var(--secondary-color);
+    position: absolute;
+    top: 30px; /* ارتفاع navbar */
+    left: 0;
+    right: 0;
+    padding: 10px 5px;
+    z-index: 100;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+}

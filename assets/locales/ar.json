@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "locale": "ar",
+    "dir": "rtl"
+  },
+  "app": {
+    "title": "تطبيقي"
+  },
+  "button": {
+    "add": "إضافة",
+    "cancel": "إلغاء"
+  },
+  "messages": {
+    "welcome": "مرحبا"
+  }
+}

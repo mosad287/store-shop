@@ -1,0 +1,11 @@
+{
+  "brand": "MyApp",
+  "home": "Home",
+  "about": "About",
+  "contact": "Contact",
+  "cart": "Cart",
+  "product": "Product",
+  "dark": "Dark",
+  "light": "Light",
+  "toggle_theme": "Toggle theme"
+}
