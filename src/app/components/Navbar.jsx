@@ -59,6 +59,7 @@ const Navbar = () => {
         <div className={`nav-links ${open ? 'open' : ''}`} role="navigation">
           <a className="nav-link" href="home">{t('home')}</a>
           <a className="nav-link" href="about">{t('about')}</a>
+          
           <a className="nav-link" href="contact">{t('contact')}</a>
           <a className="nav-link" href="cart">{t('cart')}</a>
           <a className="nav-link" href="product">{t('product')}</a>
